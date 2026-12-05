@@ -1,0 +1,112 @@
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background-color: #fff5f8;
+  color: #4a2a37;
+}
+
+h1, h2, h3 {
+  color: #7a3550;
+}
+
+
+.bg-light {
+  background-color: #fbe0ea !important;
+}
+
+
+.navbar {
+  background-color: #f6c1d4;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #7a3550;
+}
+
+.navbar .nav-link {
+  color: #7a3550;
+}
+
+.navbar .nav-link:hover {
+  color: #4a2a37;
+}
+
+.btn-warning {
+  background-color: #fbe0ea;
+  border-color: #ee9fbb;
+  color: #7a3550;
+  font-weight: bold;
+}
+
+.btn-warning:hover {
+  background-color: #ee9fbb;
+  border-color: #ee9fbb;
+  color: #4a2a37;
+}
+
+
+.display-4 {
+  color: #7a3550;
+}
+
+.lead {
+  color: #6b4a57;
+}
+
+
+.card {
+  border: none;
+  box-shadow: 0 2px 8px rgba(122, 53, 80, 0.15);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  transition: transform 0.2s;
+}
+
+.card-title {
+  font-size: 1.1rem;
+}
+
+
+.badge.text-bg-danger {
+  background-color: #ee9fbb !important;
+  color: #4a2a37 !important;
+}
+
+.table thead th {
+  background-color: #f6c1d4;
+  color: #7a3550;
+}
+
+
+.accordion-button:not(.collapsed) {
+  background-color: #fbe0ea;
+  color: #7a3550;
+}
+
+
+.modal-header {
+  background-color: #f6c1d4;
+  color: #7a3550;
+}
+
+
+.btn-secondary {
+  background-color: #d8b4c2;
+  border-color: #d8b4c2;
+  color: #4a2a37;
+}
+
+.btn-secondary:hover {
+  background-color: #c79aab;
+  border-color: #c79aab;
+  color: #4a2a37;
+}
+
+
+footer {
+  background-color: #f6c1d4;
+  color: #7a3550;
+}
